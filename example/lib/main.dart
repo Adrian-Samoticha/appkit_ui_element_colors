@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 import 'package:appkit_ui_element_colors/appkit_ui_element_colors.dart';
 
@@ -117,14 +117,14 @@ class _ColorHashText extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = colorContainer
         .getColorFromUiElementColor(uiElementColor)
-        .value
+        .toARGB32()
         .toRadixString(16)
         .padLeft(8, '0');
 
     return Text(
       '#$text',
       style: TextStyle(
-        color: colorContainer.textColor.withOpacity(0.5),
+        color: colorContainer.textColor.withValues(alpha: 0.5),
       ),
     );
   }
