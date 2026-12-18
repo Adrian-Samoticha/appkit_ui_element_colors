@@ -95,10 +95,14 @@ class _UiElementColorBuilderState extends State<UiElementColorBuilder> {
   void initState() {
     super.initState();
 
-    _systemColorObserverStreamSubscription = AppkitUiElementColors
-        .systemColorObserver.stream
-        .listen((_) => widget.uiElementColorContainerInstanceProvider
-            .maybeUpdate(context));
+    _systemColorObserverStreamSubscription =
+        AppkitUiElementColors.systemColorObserver.stream.listen((_) {
+      if (!mounted) {
+        return;
+      }
+
+      widget.uiElementColorContainerInstanceProvider.maybeUpdate(context);
+    });
   }
 
   @override
