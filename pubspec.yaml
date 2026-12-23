@@ -1,14 +1,14 @@
 name: appkit_ui_element_colors
 description: A Flutter plugin that exposes AppKit’s “UI Element Colors.”
-version: 1.0.1
+version: 1.0.2
 repository: https://github.com/Adrian-Samoticha/appkit_ui_element_colors/
 
 environment:
-  sdk: '>=2.19.3 <4.0.0'
+  sdk: '>=3.0.0 <4.0.0'
   flutter: ">=2.5.0"
 
 dependencies:
-  equatable: ^2.0.5
+  equatable: ^3.0.0
   flutter:
     sdk: flutter
   plugin_platform_interface: ^2.0.2

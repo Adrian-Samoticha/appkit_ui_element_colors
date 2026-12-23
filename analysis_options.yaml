@@ -25,6 +25,9 @@ linter:
     - use_super_parameters
 
 analyzer:
+  exclude:
+    - build/**
+    - macos/**
   plugins:
     - dart_code_metrics
 
